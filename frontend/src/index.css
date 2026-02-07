@@ -1,0 +1,205 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0a0a0a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #0a0a0a;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Smooth transitions */
+a, button, .pi-card, .location-card {
+  transition: all 0.2s ease;
+}
+
+/* Focus styles for accessibility */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: 2px solid #61dafb;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Discovery component styles */
+.discovery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.discovery-container .subtitle {
+  color: #888;
+  margin-top: -10px;
+  margin-bottom: 30px;
+}
+
+.discovery-form {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  border: 1px solid #333;
+}
+
+.discovery-form .form-group {
+  margin-bottom: 20px;
+}
+
+.discovery-form .form-group:last-of-type {
+  margin-bottom: 25px;
+}
+
+.discovery-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.discovery-form input {
+  width: 100%;
+  padding: 10px;
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.discovery-form input:hover:not(:disabled) {
+  border-color: #555;
+}
+
+.discovery-form input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.discovery-form small {
+  display: block;
+  margin-top: 5px;
+  color: #888;
+  font-size: 12px;
+}
+
+.discovery-status {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #333;
+  margin-bottom: 20px;
+}
+
+.discovery-status p {
+  margin-top: 15px;
+  color: #888;
+}
+
+.devices-results {
+  margin-top: 30px;
+}
+
+.devices-results h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.devices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.device-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.device-card:hover {
+  border-color: #555;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.device-info h3 {
+  margin: 0 0 10px 0;
+  color: #61dafb;
+  font-size: 18px;
+}
+
+.device-info p {
+  margin: 5px 0;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.device-info .discovery-method {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+}
+
+.device-info .discovery-method small {
+  color: #888;
+  font-style: italic;
+}
+
+.device-card .btn-secondary {
+  margin-top: auto;
+}
+
+.error-message {
+  background: #4a1a1a;
+  border: 1px solid #8a2222;
+  color: #ff6b6b;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 20px 0;
+}

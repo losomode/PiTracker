@@ -1,0 +1,49 @@
+.error-boundary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #0a0a0a;
+}
+
+.error-content {
+  max-width: 600px;
+  text-align: center;
+  background: #1a1a1a;
+  border: 2px solid #ff4444;
+  border-radius: 8px;
+  padding: 3rem;
+}
+
+.error-content h1 {
+  color: #ff4444;
+  margin: 0 0 1rem 0;
+}
+
+.error-content p {
+  color: #888;
+  margin: 0 0 2rem 0;
+}
+
+.error-content details {
+  text-align: left;
+  background: #242424;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.error-content summary {
+  cursor: pointer;
+  color: #61dafb;
+  font-weight: 500;
+}
+
+.error-content pre {
+  color: #ff4444;
+  font-size: 0.875rem;
+  overflow-x: auto;
+  margin-top: 1rem;
+}

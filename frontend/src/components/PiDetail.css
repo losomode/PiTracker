@@ -1,0 +1,244 @@
+.pi-detail {
+  max-width: 1200px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.detail-header h1 {
+  margin: 0.5rem 0;
+}
+
+.back-link {
+  color: #61dafb;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-danger {
+  background: #ff4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #cc0000;
+}
+
+/* Form Styles */
+.pi-form {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 2rem;
+  max-width: 600px;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background: #242424;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* Detail Grid */
+.detail-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.detail-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.detail-card h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  color: #61dafb;
+}
+
+.info-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #333;
+}
+
+.info-label {
+  color: #888;
+  font-weight: 500;
+}
+
+/* Services */
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.service-item {
+  background: #242424;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 1rem;
+}
+
+.service-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.service-name {
+  font-weight: 600;
+}
+
+.service-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.service-status.running {
+  background: rgba(68, 255, 68, 0.2);
+  color: #44ff44;
+}
+
+.service-status.stopped {
+  background: rgba(255, 68, 68, 0.2);
+  color: #ff4444;
+}
+
+.service-type {
+  color: #888;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+/* Use Cases Banner */
+.use-cases-banner {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  border: 2px solid #61dafb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.use-cases-banner h2 {
+  margin: 0 0 1rem 0;
+  color: #61dafb;
+  font-size: 1.3rem;
+}
+
+.use-cases-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.use-case-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.use-case-badge:hover {
+  transform: translateY(-2px);
+}
+
+.use-case-name {
+  font-size: 1rem;
+}
+
+.use-case-confidence {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  padding: 0.25rem 0.5rem;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+}
+
+/* Confidence-based colors */
+.use-case-badge.confidence-10,
+.use-case-badge.confidence-9 {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+  border: 2px solid #66bb6a;
+}
+
+.use-case-badge.confidence-8,
+.use-case-badge.confidence-7 {
+  background: linear-gradient(135deg, #61dafb 0%, #4fa8c5 100%);
+  color: #1a1a1a;
+  border: 2px solid #81e5ff;
+}
+
+.use-case-badge.confidence-6,
+.use-case-badge.confidence-5 {
+  background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+  color: white;
+  border: 2px solid #ffb732;
+}
+
+.use-case-badge.confidence-4,
+.use-case-badge.confidence-3 {
+  background: linear-gradient(135deg, #888 0%, #666 100%);
+  color: white;
+  border: 2px solid #aaa;
+}

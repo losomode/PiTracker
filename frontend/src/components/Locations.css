@@ -1,0 +1,62 @@
+.locations {
+  max-width: 1000px;
+}
+
+.locations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.location-form {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.location-form h2 {
+  margin: 0 0 1.5rem 0;
+}
+
+.locations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.location-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: border-color 0.2s;
+}
+
+.location-card:hover {
+  border-color: #61dafb;
+}
+
+.location-info h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.location-info p {
+  margin: 0 0 0.5rem 0;
+  color: #888;
+}
+
+.location-meta {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.location-actions {
+  display: flex;
+  gap: 0.5rem;
+}
